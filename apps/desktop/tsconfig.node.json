@@ -1,0 +1,10 @@
+{
+  "extends": "../../tsconfig.json",
+  "compilerOptions": {
+    "outDir": "./out",
+    "rootDir": ".",
+    "composite": true
+  },
+  "include": ["electron.vite.config.ts"],
+  "exclude": ["out", "dist", "node_modules"]
+}

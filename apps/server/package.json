@@ -1,0 +1,22 @@
+{
+  "name": "@colonyany/server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ColonyAny standalone server",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "@colonyany/server-core": "workspace:*",
+    "@hono/node-server": "catalog:"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "catalog:",
+    "tsx": "^4.7.0"
+  }
+}

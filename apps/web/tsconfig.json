@@ -1,0 +1,14 @@
+{
+  "extends": "../../tsconfig.json",
+  "compilerOptions": {
+    "outDir": "./dist",
+    "rootDir": ".",
+    "jsx": "preserve",
+    "lib": ["ES2022", "DOM", "DOM.Iterable"]
+  },
+  "include": ["src/**/*", "*.ts", "*.vue"],
+  "exclude": ["dist", "node_modules"],
+  "references": [
+    { "path": "../../packages/api" }
+  ]
+}

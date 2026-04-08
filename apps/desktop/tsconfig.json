@@ -1,0 +1,15 @@
+{
+  "extends": "../../tsconfig.json",
+  "compilerOptions": {
+    "outDir": "./out",
+    "rootDir": ".",
+    "jsx": "preserve",
+    "lib": ["ES2022", "DOM", "DOM.Iterable"]
+  },
+  "include": ["src/**/*", "electron.vite.config.ts"],
+  "exclude": ["out", "dist", "node_modules"],
+  "references": [
+    { "path": "../../packages/api" },
+    { "path": "../../packages/server-core" }
+  ]
+}

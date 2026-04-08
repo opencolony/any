@@ -1,0 +1,31 @@
+{
+  "name": "@colonyany/desktop",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ColonyAny desktop application",
+  "main": "./out/main/index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "electron-vite dev",
+    "build": "electron-vite build",
+    "preview": "electron-vite preview",
+    "clean": "rm -rf out dist"
+  },
+  "dependencies": {
+    "@colonyany/api": "workspace:*",
+    "@colonyany/server-core": "workspace:*",
+    "@electron-toolkit/preload": "^3.0.0",
+    "@electron-toolkit/utils": "^3.0.0",
+    "electron-updater": "^6.1.0",
+    "get-port": "catalog:",
+    "zod": "catalog:"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.0.0",
+    "electron": "catalog:",
+    "electron-vite": "catalog:",
+    "typescript": "catalog:",
+    "vite": "^5.0.0",
+    "vue": "catalog:"
+  }
+}
