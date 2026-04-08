@@ -48,3 +48,11 @@
 - **测试即文档**: 测试名称必须描述行为，如 `should return user when given valid id`，禁止模糊的 `test1`、`it works`
 - **测试覆盖率门槛**: 核心逻辑（`packages/server-core`、`packages/api`）必须达到 80% 以上覆盖率，CI 失败阻止合并
 - **测试隔离**: 每个测试必须独立，禁止测试间依赖顺序或共享状态
+
+### 5. 功能验证规则
+
+- **Chrome DevTools MCP 优先**: 任何功能完成后，如果适用，必须使用 **chrome-devtools** MCP 进行测试验证
+- **测试覆盖范围**: 使用 chrome-devtools MCP 进行页面截图、DOM 检查、控制台日志收集、网络请求分析等验证
+- **多端验证**: Web 端和 Electron 渲染进程的功能必须使用 chrome-devtools MCP 验证实际渲染效果
+- **性能基线**: 关键功能使用 chrome-devtools MCP 收集性能指标（LCP、FCP、内存使用），建立性能基线
+
