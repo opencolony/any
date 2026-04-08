@@ -21,11 +21,11 @@
     "zod": "catalog:"
   },
   "devDependencies": {
-    "@vitejs/plugin-vue": "^5.0.0",
+    "@vitejs/plugin-vue": "catalog:",
     "electron": "catalog:",
     "electron-vite": "catalog:",
     "typescript": "catalog:",
-    "vite": "^5.0.0",
+    "vite": "catalog:",
     "vue": "catalog:"
   }
 }

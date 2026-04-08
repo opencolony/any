@@ -6,23 +6,36 @@ packages:
 catalog:
   # TypeScript
   typescript: ^5.3.0
-  
+
   # Vue 生态
   vue: ^3.4.0
-  
+
   # Hono 生态
   hono: ^4.0.0
   '@hono/node-server': ^1.8.0
-  
+
   # Electron
   electron: ^28.0.0
   electron-vite: ^2.0.0
   electron-builder: ^24.0.0
-  
+
+  # 构建工具
+  vite: ^5.0.0
+  '@vitejs/plugin-vue': ^5.0.0
+  vue-tsc: ^1.8.0
+
+  # 测试
+  vitest: ^1.0.0
+  '@vitest/coverage-v8': ^1.0.0
+
+  # 代码质量
+  eslint: ^9.0.0
+  '@eslint/js': ^9.0.0
+  typescript-eslint: ^7.0.0
+
   # 工具
   get-port: ^7.0.0
   zod: ^3.22.0
-  vitest: ^1.0.0
 
 # 严格 Peer Dependencies
 strictPeerDependencies: true

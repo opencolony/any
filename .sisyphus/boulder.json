@@ -1,24 +1,12 @@
 {
-  "active_plan": "/home/yuexiaoliang/projects/colonyany/.sisyphus/plans/electron-vue-hono-monorepo.md",
-  "started_at": "2026-04-07T14:08:06.756Z",
+  "active_plan": "/home/yuexiaoliang/projects/colonyany/.sisyphus/plans/fix-pnpm-catalog-compliance.md",
+  "started_at": "2026-04-08T06:41:10.513Z",
   "session_ids": [
-    "ses_299045cedffeUHsRm88gmnGKP6",
-    "ses_297b9066cffe6RK5CVSLB4SghP",
-    "ses_297b8e932ffeEj7z3GEmF5BBx3",
-    "ses_297b8d60fffeA755TALscpGFHV",
-    "ses_297b05a5fffey105V5sc3kH2bP"
+    "ses_299045cedffeUHsRm88gmnGKP6"
   ],
-  "plan_name": "electron-vue-hono-monorepo",
-  "agent": "atlas",
-  "task_sessions": {
-    "todo:1": {
-      "task_key": "todo:1",
-      "task_label": "1",
-      "task_title": "初始化 pnpm Monorepo 工作区（符合稳定性规则）",
-      "session_id": "ses_297b8d60fffeA755TALscpGFHV",
-      "agent": "Sisyphus-Junior",
-      "category": "quick",
-      "updated_at": "2026-04-07T14:09:48.678Z"
-    }
-  }
+  "session_origins": {
+    "ses_299045cedffeUHsRm88gmnGKP6": "direct"
+  },
+  "plan_name": "fix-pnpm-catalog-compliance",
+  "agent": "atlas"
 }
